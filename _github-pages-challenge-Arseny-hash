@@ -1,0 +1,125 @@
+667d9503a4d9a312a5a51913940b2e
+index.html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project MVP Games</title>
+    <style>
+        body {
+            background-color: #0b0f19;
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: linear-gradient(90deg, #1e293b, #0f172a);
+            padding: 20px;
+            text-align: center;
+            border-bottom: 3px solid #3b82f6;
+            box-shadow: 0 0 15px rgba(59, 130, 246, 0.5);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+            letter-spacing: 2px;
+        }
+        header span {
+            color: #3b82f6;
+            text-shadow: 0 0 10px #3b82f6;
+        }
+        .container {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        h2 {
+            text-align: center;
+            color: #f43f5e;
+            text-shadow: 0 0 8px rgba(244, 63, 94, 0.3);
+            margin-bottom: 30px;
+        }
+        .game-card {
+            background: #1e293b;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            overflow: hidden;
+            border: 1px solid #334155;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+        }
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        .game-info {
+            padding: 15px;
+        }
+        .game-title {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 5px;
+            color: #3b82f6;
+        }
+        .game-genre {
+            color: #94a3b8;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Project <span>MVP</span> Games</h1>
+    </header>
+
+    <div class="container">
+        <h2>🔥 ЛУЧШИЕ МИРОВЫЕ ШУТЕРЫ</h2>
+
+        <!-- Карточка 1 -->
+        <div class="game-card">
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/SjCptbS07vI" allowfullscreen></iframe>
+            </div>
+            <div class="game-info">
+                <div class="game-title">S.T.A.L.K.E.R. 2: Heart of Chornobyl</div>
+                <div class="game-genre">Survival FPS / Постапокалипсис</div>
+            </div>
+        </div>
+
+        <!-- Карточка 2 -->
+        <div class="game-card">
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/WomHKQ-M_A0" allowfullscreen></iframe>
+            </div>
+            <div class="game-info">
+                <div class="game-title">Battlefield 2042</div>
+                <div class="game-genre">Масштабный Военный FPS</div>
+            </div>
+        </div>
+
+        <!-- Карточка 3 -->
+        <div class="game-card">
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/qIcTM8WXFjk" allowfullscreen></iframe>
+            </div>
+            <div class="game-info">
+                <div class="game-title">Cyberpunk 2077</div>
+                <div class="game-genre">Action RPG / Киберпанк</div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
